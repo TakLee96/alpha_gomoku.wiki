@@ -1,5 +1,4 @@
 Welcome to Alpha Gomoku wiki!
-=============================
 
 ## How does the AI work
 
