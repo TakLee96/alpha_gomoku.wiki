@@ -1,16 +1,8 @@
-Welcome to Alpha Gomoku wiki!
-
-## How does the AI work
-
-Coming soon.
-
-## Java API
-
 If you want to design your own gomoku game with this AI, or
 write your own AI that is compatible with this package, please read through
 the brief API description about package `gomoku`.
 
-### Action.java
+## Action.java
 
 Simple (x, y) tuple.
 
@@ -20,7 +12,7 @@ public int x();
 public int y();
 ```
 
-### Agent.java
+## Agent.java
 
 The main AI **MinimaxAgent.java** extends this class.
 
@@ -29,23 +21,23 @@ public Agent(boolean isBlack);
 public Action getAction(State s);
 ```
 
-### App.java
+## App.java
 
 The Swing Application. Entrance of this package.
 
-### Applet.java
+## Applet.java
 
 The HTML embeddable Applet used in `index.html`.
 
-### Counter.java
+## Counter.java
 
 A `Map<String, Number>` with default value 0 (delegate to HashMap).
 
-### Extractor.java
+## Extractor.java
 
 For internal use, to extract feature for Gomoku game.
 
-### Grid.java
+## Grid.java
 
 The Gomoku board is made up of a matrix of Grid object.
 
@@ -58,19 +50,19 @@ public void put(boolean isBlack);
 public void clean();
 ```
 
-### MinimaxAgent.java
+## MinimaxAgent.java
 
 Core AI functionality which extends `Agent`. See `Agent.java` for usage.
 
-### Move.java
+## Move.java
 
 For internal use, to keep track of x and y, as well as who.
 
-### Rewinder.java
+## Rewinder.java
 
 For internal use, to keep enough information to rewind moves in `State`.
 
-### State.java
+## State.java
 
 Keep track of the Gomoku game state with useful utility functions.
 
